@@ -1,0 +1,17 @@
+# Angular
+node_modules/
+dist/
+.angular/
+
+# .NET
+bin/
+obj/
+.vs/
+*.user
+
+# VS Code
+.vscode/
+
+# System
+.DS_Store
+Thumbs.db

@@ -1,0 +1,21 @@
+<form (ngSubmit)="onSubmit()" #taskForm="ngForm">
+    <div class="input-group mb-3">
+        <span class="input-group-text bg-white border-end-0">
+            <i class="bi bi-card-heading text-primary"></i>
+        </span>
+        <input type="text" class="form-control border-start-0 ps-0" placeholder="What needs to be done?"
+            [(ngModel)]="newTask.title" name="title" required autocomplete="off">
+    </div>
+
+    <div class="input-group mb-3">
+        <span class="input-group-text bg-white border-end-0">
+            <i class="bi bi-text-paragraph text-muted"></i>
+        </span>
+        <input type="text" class="form-control border-start-0 ps-0" placeholder="Description (optional)"
+            [(ngModel)]="newTask.description" name="description" autocomplete="off">
+    </div>
+
+    <button type="submit" class="btn btn-primary w-100 fw-bold" [disabled]="!taskForm.form.valid">
+        <i class="bi bi-plus-lg me-1"></i> Add Task
+    </button>
+</form>
